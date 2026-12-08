@@ -23,18 +23,6 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
-      - uses: vn7n24fb/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
-          UTC_OFFSET: -7
-
-      - run: |
-          mkdir -p dist/cards
-          cp profile-summary-card-output/github_dark/*.svg dist/cards/
-
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

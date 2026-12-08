@@ -47,9 +47,7 @@ const alberto = {
 ## 📊 Actividad
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/0-profile-details.svg" width="100%" />
-  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/3-stats.svg" width="49%" />
-  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/1-repos-per-language.svg" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=AlverichRJ&theme=github-dark-blue&hide_border=true&locale=es" />
 </p>
 
 <p align="center">
