@@ -47,8 +47,9 @@ const alberto = {
 ## 📊 Actividad
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlverichRJ&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=es" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlverichRJ&layout=compact&theme=github_dark&hide_border=true&locale=es&langs_count=8" height="165" />
+  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/0-profile-details.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/3-stats.svg" width="49%" />
+  <img src="https://raw.githubusercontent.com/AlverichRJ/AlverichRJ/output/cards/1-repos-per-language.svg" width="49%" />
 </p>
 
 <p align="center">
